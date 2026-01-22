@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jetson Dashboard Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding-top: 80px;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      margin-top: 20px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>🚜 Jetson Dashboard</h1>
+  <p id="status">Waiting...</p>
+  <button onclick="sayHello()">Click me</button>
+
+  <script>
+    function sayHello() {
+      document.getElementById("status").innerText = "✅ Website JavaScript is working!";
+    }
+  </script>
+</body>
+</html>
